@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Media Dashboard</title>
+  <style>
+    body{
+      background-color: #1e202a;
+    }
+ 
+:root {
+  --bg: hsl(230, 17%, 14%);
+  --card-bg: hsl(230, 23%, 27%);
+  --text: #ffffff;
+  --text-light: #ffffff;
+  --accent: #3b3054;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 2rem;
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+header p {
+  color: var(--text-light);
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+
+.followers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--card-bg);
+  text-align: center;
+  border-radius: 10px;
+  padding: 1.5rem 1rem;
+  border-top: 5px solid transparent;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: var(--text-light);
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.card h1 {
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.card p {
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  color: var(--text-light);
+}
+
+.today {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: green;
+}
+
+.today.down {
+  color: red;
+}
+
+
+.facebook {
+
+   border-top-color: #198ff5; }
+.twitter { 
+  border-top-color: #1ca0f2; }
+.instagram {
+   border-top-color: #e1306c; }
+.youtube {
+   border-top-color: #c4032a; }
+
+
+h2 {
+  margin-top: 2.5rem;
+  color: var(--text-light);
+}
+
+.overview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.small-card {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  text-align: left;
+  transition: 0.3s;
+}
+
+.small-card:hover {
+  transform: translateY(-3px);
+}
+
+.small-card p {
+  color: var(--text-light);
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.small-card h2 {
+  margin: 0.3rem 0;
+}
+
+.small-card .today {
+  font-size: 0.75rem;
+}
+
+
+body.dark {
+  --bg: #ffffff;
+  --card-bg: #fbfbfb;
+  --text: #ffffff;
+  --text-light: #8b97c6;
+}
+
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard">
+    <header>
+      <div>
+        <h1>Social Media Dashboard</h1>
+        <p>Total Followers: 23,004</p>
+      </div>
+      <div class="toggle">
+        <label for="darkmode">Dark Mode</label>
+        <input type="checkbox" id="darkmode">
+      </div>
+    </header>
+
+    <section class="followers">
+      <div class="card facebook">
+        <img src="images/icon-facebook.svg" alt="">
+        <h3>@nathanf</h3>
+        <h1>1987</h1>
+        <p>Followers</p>
+        <span class="today">▲ 12 Today</span>
+      </div>
+      <div class="card twitter">
+        <img src="images/icon-twitter.svg" alt="">
+        <h3>@nathanf</h3>
+        <h1>1044</h1>
+        <p>Followers</p>
+        <span class="today">▲ 99 Today</span>
+      </div>
+      <div class="card instagram">
+        <img src="images/icon-instagram.svg" alt="">
+        <h3>@realnathanf</h3>
+        <h1>11k</h1>
+        <p>Followers</p>
+        <span class="today">▲ 1099 Today</span>
+      </div>
+      <div class="card youtube">
+        <img src="images/icon-youtube.svg" alt="">
+        <h3>Nathan F.</h3>
+        <h1>8239</h1>
+        <p>Subscribers</p>
+        <span class="today down">▼ 144 Today</span>
+      </div>
+    </section>
+
+    <h2>Overview - Today</h2>
+    <section class="overview">
+      <div class="small-card">
+        <p>Page Views</p>
+        <h2>87</h2>
+        <span class="today up">▲ 3%</span>
+      </div>
+      <div class="small-card">
+        <p>Likes</p>
+        <h2>52</h2>
+        <span class="today down">▼ 2%</span>
+      </div>
+      <div class="small-card">
+        <p>Likes</p>
+        <h2>5462</h2>
+        <span class="today up">▲ 2257%</span>
+      </div>
+      <div class="small-card">
+        <p>Profile Views</p>
+        <h2>52k</h2>
+        <span class="today up">▲ 1375%</span>
+      </div>
+      <div class="small-card">
+        <p>Retweets</p>
+        <h2>117</h2>
+        <span class="today up">▲ 303%</span>
+      </div>
+      <div class="small-card">
+        <p>Likes</p>
+        <h2>507</h2>
+        <span class="today up">▲ 553%</span>
+      </div>
+      <div class="small-card">
+        <p>Likes</p>
+        <h2>107</h2>
+        <span class="today down">▼ 19%</span>
+      </div>
+      <div class="small-card">
+        <p>Total Views</p>
+        <h2>1407</h2>
+        <span class="today down">▼ 12%</span>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
